@@ -31,3 +31,7 @@ https://metabrainz.org/supporters/account-type
 `
 sudo apt-get install postgresql
 `
+
+### Install Java
+
+### Install ElasticSearch
