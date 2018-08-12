@@ -24,3 +24,10 @@ cp mbslave.conf.default mbslave.conf
 ### Get an API token
 
 https://metabrainz.org/supporters/account-type
+
+
+### Install PostgreSQL
+
+`
+sudo apt-get install postgresql
+`
