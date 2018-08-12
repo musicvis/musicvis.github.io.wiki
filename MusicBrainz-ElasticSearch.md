@@ -8,7 +8,19 @@ Add a limited user to sudo group
 apt-get install python-psycopg2
 `
 
+
+### Clone Repository
+
 `
 git clone https://bitbucket.org/lalinsky/mbslave.git
 `
 
+### Copy Config 
+
+`
+cp mbslave.conf.default mbslave.conf
+`
+
+### Get an API token
+
+https://metabrainz.org/supporters/account-type
